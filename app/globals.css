@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground font-sans antialiased;
+}
+
+* {
+  @apply border-border;
+}
+
+a {
+  @apply transition-colors;
+}
+
+button, input, select, textarea {
+  @apply outline-none;
+}
+
+.focus-ring {
+  @apply focus-visible:ring-2 focus-visible:ring-brand-denim focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.card-surface {
+  @apply rounded-2xl border border-border bg-white shadow-soft;
+}
