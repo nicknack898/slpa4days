@@ -1,5 +1,5 @@
 export const collectionMeta: Record<string, { title: string; description: string }> = {
-  'shop-all': { title: 'Shop All', description: 'Browse the full SLPA4DAYS MVP catalog.' },
+  'shop-all': { title: 'Shop All', description: 'Browse the full SLPA4DAYS catalog.' },
   'best-sellers': { title: 'Best Sellers', description: 'The community favorites getting the most love right now.' },
   'new-arrivals': { title: 'New Arrivals', description: 'Freshly added styles, tools, and giftable picks.' },
   apparel: { title: 'Apparel', description: 'Comfortable niche apparel built for workdays and weekends.' },
@@ -7,7 +7,7 @@ export const collectionMeta: Record<string, { title: string; description: string
   'badge-reels': { title: 'Badge Reels', description: 'Useful accessories with original speech-support-inspired designs.' },
   drinkware: { title: 'Drinkware', description: 'Giftable mugs and desk-friendly drinkware for proud supporters.' },
   totes: { title: 'Totes', description: 'Carry everyday therapy essentials with soft, practical style.' },
-  'digital-tools': { title: 'Digital Tools', description: 'Helpful downloadable-style tools prepared for future fulfillment.' },
+  'digital-tools': { title: 'Digital Tools', description: 'Downloadable templates for notes, planning, and caseload organization.' },
   'gifts-students': { title: 'Gifts for SLPA Students', description: 'Smart little picks for future SLPAs.' },
   'gifts-school-based': { title: 'Gifts for School-Based SLPAs', description: 'Favorites for campus schedules and school-year routines.' },
   'gifts-clinic-medical': { title: 'Gifts for Clinic / Medical SLPAs', description: 'Calm, polished picks for clinical environments.' },

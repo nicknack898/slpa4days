@@ -47,9 +47,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           <p className="leading-7 text-foreground/80">{product.description}</p>
 
           <div className="rounded-2xl border border-border bg-white p-5 text-sm text-foreground/70">
-            <p><strong>Made to order:</strong> {product.madeToOrder ? 'Yes — this item is produced after purchase to keep launch inventory lean.' : 'No — this item is prepared as a stocked or digital-ready product.'}</p>
+            <p><strong>Made to order:</strong> {product.madeToOrder ? 'Yes — this item is printed after you order.' : product.category === 'digital-tools' ? 'No — this is a digital download.' : 'No — this item ships from stock.'}</p>
             <p className="mt-2"><strong>Shipping note:</strong> {product.estimatedFulfillmentText}</p>
-            <p className="mt-2"><strong>Trust note:</strong> Secure checkout is handled through Stripe.</p>
+            <p className="mt-2"><strong>Secure checkout:</strong> Payment is handled through Stripe.</p>
           </div>
 
           <AddToCartForm product={product} />
@@ -70,7 +70,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
       <div className="space-y-6">
         <div>
           <p className="text-sm uppercase tracking-[0.2em] text-foreground/60">Related picks</p>
-          <h2 className="mt-2 text-3xl font-semibold">Keep shopping the niche.</h2>
+          <h2 className="mt-2 text-3xl font-semibold">You might also like.</h2>
         </div>
         <ProductGrid products={relatedProducts} />
       </div>

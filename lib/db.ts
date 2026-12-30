@@ -32,6 +32,21 @@ export async function ensureTables() {
   `;
 }
 
+export async function insertContactMessage(message: { name: string; email: string; message: string }) {
+  if (!sql) return { ok: false, reason: 'DATABASE_URL is not configured.' };
+  await sql`
+    create table if not exists contact_messages (
+      id uuid primary key default gen_random_uuid(),
+      name text not null,
+      email text not null,
+      message text not null,
+      created_at timestamptz default now()
+    )
+  `;
+  await sql`insert into contact_messages (name, email, message) values (${message.name}, ${message.email}, ${message.message})`;
+  return { ok: true };
+}
+
 export async function insertEmailSignup(email: string, source: string) {
   if (!sql) return { ok: false, reason: 'DATABASE_URL is not configured.' };
   await ensureTables();

@@ -16,6 +16,15 @@ export function AddToCartForm({ product }: { product: Product }) {
 
   const selectedImage = useMemo(() => product.images[0], [product.images]);
 
+  if (!product.available) {
+    return (
+      <div className="space-y-3">
+        <Button className="w-full" disabled>Coming soon</Button>
+        <p className="text-sm text-foreground/70">This item is not available to order yet. Join the email list below to hear when it launches.</p>
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-5">
       {colorOptions.length ? (

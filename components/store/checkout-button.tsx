@@ -40,7 +40,7 @@ export function CheckoutButton() {
 
     const stripe = await stripePromise;
     if (!stripe || !data.sessionId) {
-      setError('Stripe is not fully configured yet.');
+      setError('Checkout is not available just yet. Please check back soon.');
       setLoading(false);
       return;
     }

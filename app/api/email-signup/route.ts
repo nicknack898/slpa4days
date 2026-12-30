@@ -15,7 +15,8 @@ export async function POST(request: Request) {
 
   const result = await insertEmailSignup(parsed.data.email, parsed.data.source);
   if (!result.ok) {
-    return NextResponse.json({ message: result.reason }, { status: 503 });
+    console.error('email_signup_unavailable', result.reason);
+    return NextResponse.json({ message: 'The email list is not open just yet. Please check back soon.' }, { status: 503 });
   }
 
   return NextResponse.json({ message: 'You are on the list — thanks for joining SLPA4DAYS.' });

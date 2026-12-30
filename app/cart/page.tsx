@@ -55,7 +55,7 @@ export default function CartPage() {
               <span>Subtotal</span>
               <span className="font-semibold">{formatPrice(subtotal)}</span>
             </div>
-            <p className="text-sm text-foreground/70">Shipping is calculated at checkout. Separate packages may happen later if fulfillment providers differ.</p>
+            <p className="text-sm text-foreground/70">Shipping is calculated at checkout. Items may arrive in separate packages.</p>
             <CheckoutButton />
           </aside>
         </div>

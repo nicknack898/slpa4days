@@ -7,7 +7,7 @@ export const products: Product[] = [
   slug: 'slpa-varsity-tee',
   title: 'SLPA Varsity Tee',
   subtitle: 'Clean credential style for clinic days and coffee runs.',
-  description: 'Clean credential style for clinic days and coffee runs. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'Clean credential style for clinic days and coffee runs. An original SLPA4DAYS design, printed to order on a soft, easy-to-wear blank that works for school days, clinic days, and weekends.',
   category: 'apparel',
   collectionTags: ['best-sellers', 'new-arrivals', 'apparel', 'gifts-students', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['student', 'school-based', 'clinic-medical'],
@@ -39,7 +39,7 @@ export const products: Product[] = [
   details: [
     'Soft ringspun cotton jersey with relaxed unisex fit.',
 'Works well layered under cardigans, quarter zips, or scrub jackets.',
-'Size chart and care guide are included below before checkout.'
+'Unisex sizing from S to 2XL.'
   ]
 },
 
@@ -48,7 +48,7 @@ export const products: Product[] = [
   slug: 'coffee-charts-chaos-tee',
   title: 'Coffee, Charts & Chaos Tee',
   subtitle: 'A lightly playful staple for the busy SLPA who keeps it moving.',
-  description: 'A lightly playful staple for the busy SLPA who keeps it moving. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A lightly playful staple for the busy SLPA who keeps it moving. An original SLPA4DAYS design, printed to order on a soft, easy-to-wear blank that works for school days, clinic days, and weekends.',
   category: 'apparel',
   collectionTags: ['new-arrivals', 'apparel', 'coffee-chaos', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['school-based', 'clinic-medical'],
@@ -89,7 +89,7 @@ export const products: Product[] = [
   slug: 'school-based-slightly-overbooked-tee',
   title: 'School-Based & Slightly Overbooked Tee',
   subtitle: 'For calendar jugglers, hallway walkers, and schedule magicians.',
-  description: 'For calendar jugglers, hallway walkers, and schedule magicians. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'For calendar jugglers, hallway walkers, and schedule magicians. An original SLPA4DAYS design, printed to order on a soft, easy-to-wear blank that works for school days, clinic days, and weekends.',
   category: 'apparel',
   collectionTags: ['best-sellers', 'apparel', 'school-based-favorites', 'gifts-school-based'],
   roleTags: ['school-based'],
@@ -130,7 +130,7 @@ export const products: Product[] = [
   slug: 'slpa-retro-tour-tee',
   title: 'SLPA Retro Tour Tee',
   subtitle: 'A soft retro moment with community energy and throwback color.',
-  description: 'A soft retro moment with community energy and throwback color. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A soft retro moment with community energy and throwback color. An original SLPA4DAYS design, printed to order on a soft, easy-to-wear blank that works for school days, clinic days, and weekends.',
   category: 'apparel',
   collectionTags: ['new-arrivals', 'apparel', 'retro-collection', 'gifts-students', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['student', 'school-based', 'clinic-medical'],
@@ -171,7 +171,7 @@ export const products: Product[] = [
   slug: 'support-staff-real-impact-tee',
   title: 'Support Staff, Real Impact Tee',
   subtitle: 'A straightforward reminder that support roles shape meaningful progress.',
-  description: 'A straightforward reminder that support roles shape meaningful progress. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A straightforward reminder that support roles shape meaningful progress. An original SLPA4DAYS design, printed to order on a soft, easy-to-wear blank that works for school days, clinic days, and weekends.',
   category: 'apparel',
   collectionTags: ['best-sellers', 'apparel', 'gifts-students', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['student', 'school-based', 'clinic-medical'],
@@ -203,7 +203,7 @@ export const products: Product[] = [
   details: [
     'Minimal graphic with a message that feels affirming and grounded.',
 'Easy to gift to practicum students, teammates, and new grads.',
-'Printed to order to help us keep inventory lean in v1.'
+'Printed to order, so nothing is overproduced.'
   ]
 },
 
@@ -212,7 +212,7 @@ export const products: Product[] = [
   slug: 'tiny-wins-everyday-tee',
   title: 'Tiny Wins Everyday Tee',
   subtitle: 'Built around the quiet victories that make therapy work feel big.',
-  description: 'Built around the quiet victories that make therapy work feel big. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'Built around the quiet victories that make therapy work feel big. An original SLPA4DAYS design, printed to order on a soft, easy-to-wear blank that works for school days, clinic days, and weekends.',
   category: 'apparel',
   collectionTags: ['new-arrivals', 'apparel', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['school-based', 'clinic-medical'],
@@ -253,7 +253,7 @@ export const products: Product[] = [
   slug: 'tiny-wins-club-crewneck',
   title: 'Tiny Wins Club Crewneck',
   subtitle: 'Cozy layers for cooler mornings, data days, and after-hours charting.',
-  description: 'Cozy layers for cooler mornings, data days, and after-hours charting. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'Cozy layers for cooler mornings, data days, and after-hours charting. An original SLPA4DAYS design, printed to order on a soft, easy-to-wear blank that works for school days, clinic days, and weekends.',
   category: 'apparel',
   collectionTags: ['best-sellers', 'apparel', 'gifts-students', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['school-based', 'clinic-medical', 'student'],
@@ -294,7 +294,7 @@ export const products: Product[] = [
   slug: 'retro-speech-support-crewneck',
   title: 'Retro Speech Support Crewneck',
   subtitle: 'A vintage-leaning layer with calm color and easy confidence.',
-  description: 'A vintage-leaning layer with calm color and easy confidence. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A vintage-leaning layer with calm color and easy confidence. An original SLPA4DAYS design, printed to order on a soft, easy-to-wear blank that works for school days, clinic days, and weekends.',
   category: 'apparel',
   collectionTags: ['apparel', 'retro-collection', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['school-based', 'clinic-medical'],
@@ -326,7 +326,7 @@ export const products: Product[] = [
   details: [
     'Retro palette, premium fleece, and a laid-back everyday silhouette.',
 'Ideal for campus duty, clinic commutes, and weekend reset days.',
-'Made to order to reduce overproduction and keep launches nimble.'
+'Made to order to reduce overproduction.'
   ]
 },
 
@@ -335,7 +335,7 @@ export const products: Product[] = [
   slug: 'slpa-quarter-zip',
   title: 'SLPA Quarter Zip',
   subtitle: 'A more polished layer for early starts, meetings, and team days.',
-  description: 'A more polished layer for early starts, meetings, and team days. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A more polished layer for early starts, meetings, and team days. An original SLPA4DAYS design, printed to order on a soft, easy-to-wear blank that works for school days, clinic days, and weekends.',
   category: 'apparel',
   collectionTags: ['best-sellers', 'apparel', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['school-based', 'clinic-medical'],
@@ -376,7 +376,7 @@ export const products: Product[] = [
   slug: 'future-slpa-sticker',
   title: 'Future SLPA Sticker',
   subtitle: 'A small confidence boost for laptops, water bottles, and planners.',
-  description: 'A small confidence boost for laptops, water bottles, and planners. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A small confidence boost for laptops, water bottles, and planners. An original SLPA4DAYS design that adds a little personality to laptops, tumblers, clipboards, and planners.',
   category: 'stickers',
   collectionTags: ['new-arrivals', 'stickers', 'gifts-students'],
   roleTags: ['student'],
@@ -395,7 +395,7 @@ export const products: Product[] = [
   badge: 'New',
   available: true,
   madeToOrder: false,
-  estimatedFulfillmentText: 'Digital or stocked items are prepared quickly and stay U.S.-launch ready.',
+  estimatedFulfillmentText: 'Most orders ship in 2–7 business days within the U.S.',
   stripePriceId: undefined,
   printifyProductId: undefined,
   printifyVariantMap: undefined,
@@ -411,7 +411,7 @@ export const products: Product[] = [
   slug: 'coffee-before-caseload-sticker',
   title: 'Coffee Before Caseload Sticker',
   subtitle: 'Because some days begin with caffeine before the schedule even opens.',
-  description: 'Because some days begin with caffeine before the schedule even opens. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'Because some days begin with caffeine before the schedule even opens. An original SLPA4DAYS design that adds a little personality to laptops, tumblers, clipboards, and planners.',
   category: 'stickers',
   collectionTags: ['best-sellers', 'stickers', 'coffee-chaos', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['school-based', 'clinic-medical'],
@@ -430,7 +430,7 @@ export const products: Product[] = [
   badge: 'Best Seller',
   available: true,
   madeToOrder: false,
-  estimatedFulfillmentText: 'Digital or stocked items are prepared quickly and stay U.S.-launch ready.',
+  estimatedFulfillmentText: 'Most orders ship in 2–7 business days within the U.S.',
   stripePriceId: undefined,
   printifyProductId: undefined,
   printifyVariantMap: undefined,
@@ -446,7 +446,7 @@ export const products: Product[] = [
   slug: 'school-days-speech-ways-sticker',
   title: 'School Days, Speech Ways Sticker',
   subtitle: 'A bright school-based pick with subtle retro personality.',
-  description: 'A bright school-based pick with subtle retro personality. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A bright school-based pick with subtle retro personality. An original SLPA4DAYS design that adds a little personality to laptops, tumblers, clipboards, and planners.',
   category: 'stickers',
   collectionTags: ['new-arrivals', 'stickers', 'retro-collection', 'school-based-favorites', 'gifts-students', 'gifts-school-based'],
   roleTags: ['school-based', 'student'],
@@ -465,7 +465,7 @@ export const products: Product[] = [
   badge: 'New',
   available: true,
   madeToOrder: false,
-  estimatedFulfillmentText: 'Digital or stocked items are prepared quickly and stay U.S.-launch ready.',
+  estimatedFulfillmentText: 'Most orders ship in 2–7 business days within the U.S.',
   stripePriceId: undefined,
   printifyProductId: undefined,
   printifyVariantMap: undefined,
@@ -481,7 +481,7 @@ export const products: Product[] = [
   slug: 'communication-looks-different-badge-reel',
   title: 'Communication Looks Different Badge Reel',
   subtitle: 'An encouraging badge reel with a message that feels both modern and kind.',
-  description: 'An encouraging badge reel with a message that feels both modern and kind. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'An encouraging badge reel with a message that feels both modern and kind. An original SLPA4DAYS design made for the ID badge you wear every day.',
   category: 'badge-reels',
   collectionTags: ['best-sellers', 'badge-reels', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['school-based', 'clinic-medical'],
@@ -517,7 +517,7 @@ export const products: Product[] = [
   slug: 'retro-smiley-slpa-badge-reel',
   title: 'Retro Smiley SLPA Badge Reel',
   subtitle: 'A soft retro accessory that keeps everyday badges feeling a little brighter.',
-  description: 'A soft retro accessory that keeps everyday badges feeling a little brighter. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A soft retro accessory that keeps everyday badges feeling a little brighter. An original SLPA4DAYS design made for the ID badge you wear every day.',
   category: 'badge-reels',
   collectionTags: ['new-arrivals', 'badge-reels', 'retro-collection', 'gifts-students', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['school-based', 'clinic-medical', 'student'],
@@ -544,7 +544,7 @@ export const products: Product[] = [
   details: [
     'Retro artwork with a sturdy swivel clip and comfortable pull length.',
 'Adds personality to workwear, cardigans, and lanyard-heavy days.',
-'Made to order with room for Printify/fulfillment mapping later.'
+'Made to order and a fun everyday upgrade from a plain clip.'
   ]
 },
 
@@ -553,7 +553,7 @@ export const products: Product[] = [
   slug: 'proud-mom-of-an-slpa-mug',
   title: 'Proud Mom of an SLPA Mug',
   subtitle: 'A warm, giftable mug for the support system cheering every milestone on.',
-  description: 'A warm, giftable mug for the support system cheering every milestone on. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A warm, giftable mug for the support system cheering every milestone on. An original SLPA4DAYS design made for gifting to the people who cheer SLPAs on.',
   category: 'drinkware',
   collectionTags: ['best-sellers', 'drinkware', 'coffee-chaos', 'proud-family-gifts'],
   roleTags: ['proud-family'],
@@ -588,7 +588,7 @@ export const products: Product[] = [
   slug: 'school-based-slpa-tote',
   title: 'School-Based SLPA Tote',
   subtitle: 'A roomy carryall for visuals, snacks, notebooks, and one more clipboard.',
-  description: 'A roomy carryall for visuals, snacks, notebooks, and one more clipboard. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A roomy carryall for visuals, snacks, notebooks, and one more clipboard. An original SLPA4DAYS design with room for materials, a laptop, and everything else the day requires.',
   category: 'totes',
   collectionTags: ['best-sellers', 'totes', 'school-based-favorites', 'gifts-students', 'gifts-school-based'],
   roleTags: ['school-based', 'student'],
@@ -624,7 +624,7 @@ export const products: Product[] = [
   slug: 'daily-session-notes-digital-tool',
   title: 'Daily Session Notes Digital Tool',
   subtitle: 'A streamlined printable and digital notes system for busy school-based days.',
-  description: 'A streamlined printable and digital notes system for busy school-based days. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A streamlined printable and digital notes system for busy school-based days. An original SLPA4DAYS template you can print or fill in digitally.',
   category: 'digital-tools',
   collectionTags: ['new-arrivals', 'digital-tools', 'school-based-favorites', 'gifts-students', 'gifts-school-based'],
   roleTags: ['school-based', 'student'],
@@ -640,15 +640,15 @@ export const products: Product[] = [
   },
   price: 1200,
   compareAtPrice: 1800,
-  badge: 'New',
-  available: true,
+  badge: 'Coming Soon',
+  available: false,
   madeToOrder: false,
-  estimatedFulfillmentText: 'Digital or stocked items are prepared quickly and stay U.S.-launch ready.',
+  estimatedFulfillmentText: 'Digital download — nothing ships physically.',
   stripePriceId: undefined,
   printifyProductId: undefined,
   printifyVariantMap: undefined,
   details: [
-    'Instant-download style product placeholder for future file delivery flows.',
+    'PDF and Canva formats for printing or filling in on a device.',
 'Structured for quick session logging, prompts, and follow-up notes.',
 'Great starter tool for students building a smoother documentation habit.'
   ]
@@ -659,7 +659,7 @@ export const products: Product[] = [
   slug: 'caseload-snapshot-digital-tool',
   title: 'Caseload Snapshot Digital Tool',
   subtitle: 'A simple overview sheet for keeping caseload details visible at a glance.',
-  description: 'A simple overview sheet for keeping caseload details visible at a glance. This original SLPA4DAYS product was written for a niche speech support audience and designed to feel calm, capable, and easy to gift.',
+  description: 'A simple overview sheet for keeping caseload details visible at a glance. An original SLPA4DAYS template you can print or fill in digitally.',
   category: 'digital-tools',
   collectionTags: ['best-sellers', 'digital-tools', 'school-based-favorites', 'gifts-school-based', 'gifts-clinic-medical'],
   roleTags: ['school-based', 'clinic-medical'],
@@ -675,17 +675,17 @@ export const products: Product[] = [
   },
   price: 1600,
   compareAtPrice: undefined,
-  badge: 'Best Seller',
-  available: true,
+  badge: 'Coming Soon',
+  available: false,
   madeToOrder: false,
-  estimatedFulfillmentText: 'Digital or stocked items are prepared quickly and stay U.S.-launch ready.',
+  estimatedFulfillmentText: 'Digital download — nothing ships physically.',
   stripePriceId: undefined,
   printifyProductId: undefined,
   printifyVariantMap: undefined,
   details: [
     'Overview template for caseload planning, quick status checks, and prep.',
 'A low-lift digital essential for organized starts to the week.',
-'Placeholder structure is ready to swap for actual file fulfillment later.'
+'PDF and Canva formats included.'
   ]
 },
 ];

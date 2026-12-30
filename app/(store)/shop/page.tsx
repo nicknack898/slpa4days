@@ -19,7 +19,7 @@ export default function ShopPage({ searchParams }: { searchParams: Record<string
       <div className="max-w-2xl space-y-4">
         <p className="text-sm uppercase tracking-[0.2em] text-foreground/60">Shop all</p>
         <h1 className="text-4xl font-semibold tracking-tight md:text-5xl">Original picks for SLPAs, students, and proud supporters.</h1>
-        <p className="text-lg leading-8 text-foreground/70">Easy-to-shop product discovery with simple filters, role-aware catalog data, and room to grow into a full fulfillment backend later.</p>
+        <p className="text-lg leading-8 text-foreground/70">Filter by product type, color, or size to find the right fit for your workday — or the right gift for the SLPA in your life.</p>
       </div>
       <FilterBar types={options.types} colors={options.colors} sizes={options.sizes} />
       <ProductGrid products={filteredProducts} />

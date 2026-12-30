@@ -8,7 +8,7 @@ export type ProductType =
 
 export type RoleTag = 'student' | 'school-based' | 'clinic-medical' | 'proud-family';
 
-export type ProductBadge = 'New' | 'Best Seller' | 'Made to Order';
+export type ProductBadge = 'New' | 'Best Seller' | 'Made to Order' | 'Coming Soon';
 
 export type ProductVariant = {
   id: string;

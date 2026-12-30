@@ -70,6 +70,7 @@ DATABASE_URL=postgres://...
 3. The app auto-creates these tables on first write attempt:
    - `email_signups`
    - `orders`
+   - `contact_messages`
 4. Recommended extension for UUID generation:
    ```sql
    create extension if not exists pgcrypto;
@@ -134,7 +135,7 @@ public/placeholders/
 
 ## Launch-minded roadmap
 
-- Connect contact form submission.
+- Send contact form messages (stored in the `contact_messages` table) to a support inbox.
 - Add real digital download delivery.
 - Add transactional email.
 - Replace placeholder SVGs with final branded mockups.

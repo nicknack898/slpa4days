@@ -18,12 +18,13 @@ export async function POST(request: Request) {
   }
 
   if (!env.stripeSecretKey) {
-    return NextResponse.json({ message: 'Stripe is not configured yet. Add STRIPE_SECRET_KEY to enable checkout.' }, { status: 503 });
+    return NextResponse.json({ message: 'Checkout is not available just yet. Please check back soon.' }, { status: 503 });
   }
 
   const lineItems = payload.data.items.map((item) => {
     const product = getProductBySlug(item.slug);
     if (!product) throw new Error(`Product not found for slug ${item.slug}`);
+    if (!product.available) throw new Error(`Product is not available: ${item.slug}`);
 
     return {
       quantity: item.quantity,
@@ -53,7 +54,7 @@ export async function POST(request: Request) {
     cancel_url: `${env.appUrl}/cart`,
     line_items: lineItems,
     metadata: {
-      source: 'slpa4days-mvp'
+      source: 'slpa4days-store'
     },
     phone_number_collection: { enabled: false },
     allow_promotion_codes: false

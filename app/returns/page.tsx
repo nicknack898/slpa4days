@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function ReturnsPage() {
   return (
-    <ContentPage title="Returns" intro="Launch policies that support a lean, made-to-order catalog.">
+    <ContentPage title="Returns" intro="Our policy for made-to-order products.">
       <ul className="list-disc space-y-3 pl-5">
         <li>Because many products are made to order, SLPA4DAYS does not accept returns or exchanges for buyer&apos;s remorse.</li>
         <li>If an item arrives damaged, misprinted, or clearly wrong, please reach out so a replacement or refund can be reviewed.</li>

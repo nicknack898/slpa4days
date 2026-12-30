@@ -8,7 +8,7 @@ import { ProductGrid } from '@/components/store/product-grid';
 import { getAllProducts } from '@/lib/catalog';
 
 const featuredCollections = [
-  { title: 'Best Sellers', href: '/collections/best-sellers', description: 'The styles and tools the niche keeps reaching for.' },
+  { title: 'Best Sellers', href: '/collections/best-sellers', description: 'The styles SLPAs keep reaching for.' },
   { title: 'School-Based Favorites', href: '/collections/school-based-favorites', description: 'Built around campus life, schedule changes, and practical daily use.' },
   { title: 'Retro Collection', href: '/collections/retro-collection', description: 'Soft throwback color with modern, easy-to-gift polish.' },
   { title: 'Coffee & Chaos', href: '/collections/coffee-chaos', description: 'A lightly playful lane for fast mornings and fuller caseloads.' }
@@ -42,9 +42,9 @@ export default function HomePage() {
             <Button asChild variant="outline" size="lg"><Link href="/about">Meet the mission</Link></Button>
           </div>
           <div className="grid gap-4 sm:grid-cols-3">
-            <div className="card-surface p-4"><p className="text-sm font-semibold">18 seeded products</p><p className="mt-1 text-sm text-foreground/65">Ready to demo and easy to expand.</p></div>
-            <div className="card-surface p-4"><p className="text-sm font-semibold">U.S. launch ready</p><p className="mt-1 text-sm text-foreground/65">Simple policies, Stripe checkout, no extra complexity.</p></div>
-            <div className="card-surface p-4"><p className="text-sm font-semibold">Printify-prepared</p><p className="mt-1 text-sm text-foreground/65">Catalog fields are ready for fulfillment mapping later.</p></div>
+            <div className="card-surface p-4"><p className="text-sm font-semibold">Original designs</p><p className="mt-1 text-sm text-foreground/65">Tees, crewnecks, stickers, badge reels, and more.</p></div>
+            <div className="card-surface p-4"><p className="text-sm font-semibold">Ships across the U.S.</p><p className="mt-1 text-sm text-foreground/65">Clear policies and secure Stripe checkout.</p></div>
+            <div className="card-surface p-4"><p className="text-sm font-semibold">Made to order</p><p className="mt-1 text-sm text-foreground/65">Printed just for you, usually within 2–7 business days.</p></div>
           </div>
         </div>
         <div className="card-surface overflow-hidden bg-gradient-to-br from-brand-lavender/50 via-white to-brand-sage/40 p-5">
@@ -56,7 +56,7 @@ export default function HomePage() {
         <div className="flex items-end justify-between gap-4">
           <div>
             <p className="text-sm uppercase tracking-[0.2em] text-foreground/60">Best sellers</p>
-            <h2 className="mt-2 text-3xl font-semibold">A fast first look at the launch lineup.</h2>
+            <h2 className="mt-2 text-3xl font-semibold">A first look at the launch lineup.</h2>
           </div>
           <Link href="/collections/best-sellers" className="text-sm font-medium underline-offset-4 hover:underline">View all</Link>
         </div>
@@ -105,9 +105,9 @@ export default function HomePage() {
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-3">
-          <div className="card-surface p-6"><HeartHandshake className="h-6 w-6" /><h3 className="mt-4 font-semibold">Community-first</h3><p className="mt-2 text-sm text-foreground/70">Written and merchandised around SLPA realities, not generic therapy tropes.</p></div>
+          <div className="card-surface p-6"><HeartHandshake className="h-6 w-6" /><h3 className="mt-4 font-semibold">Community-first</h3><p className="mt-2 text-sm text-foreground/70">Designed around real SLPA workdays, not generic therapy tropes.</p></div>
           <div className="card-surface p-6"><ShieldCheck className="h-6 w-6" /><h3 className="mt-4 font-semibold">Secure checkout</h3><p className="mt-2 text-sm text-foreground/70">Hosted Stripe checkout keeps payment handling simple and trustworthy.</p></div>
-          <div className="card-surface p-6"><PackageCheck className="h-6 w-6" /><h3 className="mt-4 font-semibold">Made-to-order aware</h3><p className="mt-2 text-sm text-foreground/70">Most apparel and accessories are positioned for a lean, low-inventory launch.</p></div>
+          <div className="card-surface p-6"><PackageCheck className="h-6 w-6" /><h3 className="mt-4 font-semibold">Made-to-order aware</h3><p className="mt-2 text-sm text-foreground/70">Most apparel and accessories are printed after you order, so nothing sits in a warehouse.</p></div>
         </div>
       </section>
 
@@ -116,7 +116,7 @@ export default function HomePage() {
           <div>
             <p className="text-sm uppercase tracking-[0.2em] text-foreground/60">Email list</p>
             <h2 className="mt-2 text-3xl font-semibold">Get the launch notes and next restock first.</h2>
-            <p className="mt-3 max-w-2xl text-sm leading-6 text-foreground/70">We keep it simple in v1: new arrivals, useful updates, and first access to future SLPA-specific drops.</p>
+            <p className="mt-3 max-w-2xl text-sm leading-6 text-foreground/70">We keep it simple: new arrivals, useful updates, and first access to upcoming SLPA-specific drops.</p>
           </div>
           <EmailSignupForm source="homepage" />
         </div>

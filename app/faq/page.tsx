@@ -3,15 +3,15 @@ import { ContentPage } from '@/components/sections/content-page';
 
 export const metadata: Metadata = {
   title: 'FAQ',
-  description: 'Answers about product timing, made-to-order details, digital tools, checkout, and launch limitations.'
+  description: 'Answers about shipping times, made-to-order items, digital tools, and checkout.'
 };
 
 export default function FAQPage() {
   return (
-    <ContentPage title="FAQ" intro="Quick answers for a clean launch experience.">
+    <ContentPage title="FAQ" intro="Quick answers to the questions we hear most.">
       <div>
         <h2 className="text-xl font-semibold">Are you shipping internationally?</h2>
-        <p className="mt-2">Not at launch. SLPA4DAYS is U.S. only for the MVP so fulfillment and support can stay simple and reliable.</p>
+        <p className="mt-2">Not yet. SLPA4DAYS currently ships within the U.S. only so fulfillment and support stay simple and reliable.</p>
       </div>
       <div>
         <h2 className="text-xl font-semibold">Are products made to order?</h2>
@@ -19,7 +19,7 @@ export default function FAQPage() {
       </div>
       <div>
         <h2 className="text-xl font-semibold">Do digital tools ship physically?</h2>
-        <p className="mt-2">No. Digital tools are set up as future-ready download products. The MVP catalog is prepared for that delivery flow later.</p>
+        <p className="mt-2">No. Digital tools are downloadable files, so nothing is mailed. They are marked Coming Soon while we finish them — join the email list to hear when they are available.</p>
       </div>
       <div>
         <h2 className="text-xl font-semibold">Is checkout secure?</h2>
@@ -27,7 +27,7 @@ export default function FAQPage() {
       </div>
       <div>
         <h2 className="text-xl font-semibold">Can items arrive separately?</h2>
-        <p className="mt-2">Yes. As fulfillment expands, separate packages may happen when different providers or production paths are involved.</p>
+        <p className="mt-2">Yes. Items in the same order are sometimes produced in different facilities, so they may arrive in separate packages.</p>
       </div>
     </ContentPage>
   );
